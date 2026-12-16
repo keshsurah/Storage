@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/keshsurah/Storage/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/keshsurah/Storage/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/keshsurah/Storage/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/keshsurah/Storage/tree/master/0119-pascals-triangle-ii) |
 | [0204-count-primes](https://github.com/keshsurah/Storage/tree/master/0204-count-primes) |
 | [0287-find-the-duplicate-number](https://github.com/keshsurah/Storage/tree/master/0287-find-the-duplicate-number) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/keshsurah/Storage/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/keshsurah/Storage/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/keshsurah/Storage/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/keshsurah/Storage/tree/master/0119-pascals-triangle-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/keshsurah/Storage/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/keshsurah/Storage/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Binary Search Tree
