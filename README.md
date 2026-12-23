@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/keshsurah/Storage/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/keshsurah/Storage/tree/master/0482-license-key-formatting) |
 | [0567-permutation-in-string](https://github.com/keshsurah/Storage/tree/master/0567-permutation-in-string) |
+| [0796-rotate-string](https://github.com/keshsurah/Storage/tree/master/0796-rotate-string) |
 | [0831-masking-personal-information](https://github.com/keshsurah/Storage/tree/master/0831-masking-personal-information) |
 | [0844-backspace-string-compare](https://github.com/keshsurah/Storage/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/keshsurah/Storage/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -428,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/keshsurah/Storage/tree/master/0459-repeated-substring-pattern) |
+| [0796-rotate-string](https://github.com/keshsurah/Storage/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
