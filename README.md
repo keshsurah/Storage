@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/keshsurah/Storage/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/keshsurah/Storage/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/keshsurah/Storage/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/keshsurah/Storage/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/keshsurah/Storage/tree/master/0287-find-the-duplicate-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/keshsurah/Storage/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/keshsurah/Storage/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -460,4 +461,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/keshsurah/Storage/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/keshsurah/Storage/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
